@@ -1,4 +1,6 @@
 -- Esquema de base de datos para Venta de Abarrotes (MySQL 8.0)
+SET NAMES utf8mb4;
+SET CHARACTER SET utf8mb4;
 
 CREATE DATABASE IF NOT EXISTS abarrotes_db
     CHARACTER SET utf8mb4
